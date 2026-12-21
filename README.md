@@ -9,6 +9,8 @@ Pusan National University
 [![Python](https://img.shields.io/badge/Python-3.11-3874A4?style=flat-square)](#quick-start)
 [![PyTorch](https://img.shields.io/badge/PyTorch-CPU-DF5739?style=flat-square)](ddfl.py)
 
+**JCR Q1 · Top 21.85%** in Telecommunications · [2023 JIF rank 26/119](https://www.cnb.uran.ru/dir_images/userfiles/files/IF_JCR%2723.pdf#page=50)
+
 [Paper](https://doi.org/10.1109/LWC.2024.3458920) · [Quick start](#quick-start) · [Method and assumptions](docs/method.md) · [Citation](#citation)
 
 </div>
